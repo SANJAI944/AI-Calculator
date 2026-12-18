@@ -1,5 +1,9 @@
 # AI Calculator
 
+[**Open live demo**](https://sanjai944.github.io/AI-Calculator/)
+
+Use the keypad or keyboard immediately. Voice input depends on browser support and microphone permission.
+
 A voice-enabled calculator by [Sanjai T.](https://sanjai944.github.io/). Use the keypad, keyboard or microphone to enter arithmetic and hear the result read aloud.
 
 ## Try it
