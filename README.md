@@ -32,7 +32,7 @@ The browser's Web Speech API handles recognition and spoken answers. Depending o
 - Use **Enter** or **=** for the result, **Backspace** to edit and **Esc** to clear.
 - Uncheck **Speak answers** to silence spoken results.
 
-Voice input accepts digits and English number words from zero through twenty. Use digits for larger values. Parentheses and complex expressions are unsupported. Results use floating-point arithmetic rounded to 15 significant digits.
+Voice input accepts digits and English number words from zero through twenty. Say decimal digits separately, as in “two point five times four”. Use digits for larger values. Parentheses and complex expressions are unsupported. Results use floating-point arithmetic rounded to 15 significant digits.
 
 ## Tests
 

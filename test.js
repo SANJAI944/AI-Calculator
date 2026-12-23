@@ -13,4 +13,8 @@ for (const text of ["", "3/0", "2+", "2 3", "alert(1)", "1.2.3"]) {
   assert.throws(() => evaluateMath(text));
 }
 assert.throws(() => evaluateMath("-1", "sqrt"));
-console.log("15 checks passed");
+assert.equal(evaluateMath(parseVoice("two point five times four")), 10);
+assert.equal(evaluateMath(parseVoice("point zero five plus one")), 1.05);
+assert.equal(evaluateMath(parseVoice("12x3")), 36);
+assert.throws(() => evaluateMath(parseVoice("two three")));
+console.log("19 checks passed");

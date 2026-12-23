@@ -2,11 +2,14 @@
 
 function parseVoice(text) {
   const numbers = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty".split(" ");
-  return text.toLowerCase().trim().replace(/^what is\s+/, "").replace(/[?.]$/, "")
+  const expression = text.toLowerCase().trim().replace(/^what is\s+/, "").replace(/[?.]$/, "")
     .replace(/\b(multiplied by|times|x)\b|×/g, "*")
     .replace(/\bdivided by\b|÷/g, "/")
     .replace(/\bplus\b/g, "+").replace(/\bminus\b|−/g, "-")
     .replace(/\b[a-z]+\b/g, word => numbers.includes(word) ? numbers.indexOf(word) : word);
+  return expression.replace(/\s*\bpoint\s+(\d(?:\s+\d\b)*)\b/g,
+    (_, digits) => "." + digits.replace(/\s/g, ""))
+    .replace(/(\d)\s*x\s*(?=\d)/g, "$1*");
 }
 
 function evaluateMath(input, action = "") {
